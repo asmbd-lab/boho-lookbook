@@ -1,0 +1,6 @@
+{
+  "name": "BOHO — Interactive Editorial Lookbook",
+  "description": "A luxury dark wabi-sabi interactive editorial lookbook and web catalog for BOHO (boho™), featuring 172 handcrafted pieces across Earthenware & Pottery, ORAH Terracotta Lamps, and RAYAA Ceiling Pendant Lights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
